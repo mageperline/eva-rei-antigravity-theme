@@ -1,5 +1,7 @@
 # EVA-00 // Rei Ayanami Theme for Antigravity
 
+[English](./README.en.md) | 简体中文
+
 > **零号机深海钴蓝驾驶舱主题** — 为 Antigravity 2.38+（配合 `chuanban-antigravity-theme-patch`）打造的《新世纪福音战士》绫波丽 / NERV 风格全套 UI 皮肤。
 
 ![EVA-00 Rei Ayanami Theme Preview](./assets/preview-main.png)
